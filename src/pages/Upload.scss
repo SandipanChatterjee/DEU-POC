@@ -1,0 +1,111 @@
+// Upload page styles
+$primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+$primary-color: #667eea;
+$text-dark: #333;
+$text-muted: #666;
+$white: white;
+$border-color: #667eea;
+$hover-bg: #f8f9ff;
+
+.upload-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: $primary-gradient;
+  position: relative;
+}
+
+.logout-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 0.5rem 1rem;
+  background: $white;
+  color: $primary-color;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s;
+
+  &:hover {
+    background: #f5f5f5;
+  }
+}
+
+.upload-box {
+  background: $white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+
+  h2 {
+    margin-bottom: 1.5rem;
+    color: $text-dark;
+  }
+}
+
+.upload-area {
+  width: 300px;
+  height: 200px;
+  border: 2px dashed $border-color;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin: 0 auto 1rem;
+  transition: background 0.3s;
+  overflow: hidden;
+
+  &:hover {
+    background: $hover-bg;
+  }
+}
+
+.upload-placeholder {
+  text-align: center;
+  color: #888;
+
+  .upload-icon {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+}
+
+.preview-image {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.file-name {
+  color: $text-muted;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.upload-button {
+  padding: 0.75rem 2rem;
+  background: $primary-gradient;
+  color: $white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: opacity 0.3s;
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &:hover:not(:disabled) {
+    opacity: 0.9;
+  }
+}
